@@ -1,6 +1,6 @@
 # Hi, I'm Mayank 👋
 
-I'm a Senior Scientist in **Biologics Process R&D at Merck & Co.**, working on downstream process development for biologics: chromatography, ultrafiltration/diafiltration, and the molecular and biophysical modeling that supports both. I work at the boundary of wet-lab process development and computational tools, with a particular interest in bringing mechanistic modeling and ML into routine CMC workflows.
+I'm an Associate Principal Scientist in **Biologics Process R&D at Merck & Co.**, working on downstream process development for biologics: chromatography, ultrafiltration/diafiltration, and the molecular and biophysical modeling that supports both. I work at the boundary of wet-lab process development and computational tools, with a particular interest in bringing mechanistic modeling and ML into routine CMC workflows.
 
 🔗 **Portfolio:** [max3925vats.github.io](https://max3925vats.github.io) · **Google Scholar:** [profile](https://scholar.google.com/citations?user=GGoXbO8AAAAJ) · **LinkedIn:** [/in/vatsm](https://www.linkedin.com/in/vatsm/)
 
