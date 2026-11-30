@@ -15,8 +15,14 @@ I'm an Associate Principal Scientist in **Biologics Process R&D at Merck & Co.**
 
 ---
 
+### Projects
+
+- **[zotero-docling](https://github.com/max3925vats/zotero-docling)**: a Zotero plugin (Zotero 8 to 10) that converts PDF attachments to Markdown with [Docling](https://github.com/docling-project/docling) and attaches the `.md` to the same item. It can also describe figures with a remote vision API (OpenAI, Anthropic, Ollama and others) and mark page numbers. [Docs](https://max3925vats.github.io/zotero-docling/) · [Latest release](https://github.com/max3925vats/zotero-docling/releases/latest)
+
+---
+
 ### About this corner of GitHub
 
-I'm a process development scientist who reads code more than he writes it, but I'm working at that boundary deliberately. Most of what lives here is scratch work in Python: data processing for chromatography experiments, modeling pipelines, and small utilities. The polished writeups live on the [portfolio site](https://max3925vats.github.io).
+I'm a process development scientist who reads code more than he writes it, but I'm working at that boundary deliberately. Apart from zotero-docling, most of what lives here is scratch work in Python: data processing for chromatography experiments, modeling pipelines, and small utilities. The polished writeups live on the [portfolio site](https://max3925vats.github.io).
 
 If you're a biopharma or computational-bio person interested in how molecular modeling and ML can show up inside CMC workflows, get in touch. Happy to compare notes.
